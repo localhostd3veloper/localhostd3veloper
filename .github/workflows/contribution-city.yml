@@ -1,4 +1,4 @@
-name: Generate Snake Animation
+name: Generate Contribution City
 
 on:
   schedule:
@@ -16,13 +16,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?color_snake=#bb9af7&color_dots=#c0caf5,#7aa2f7,#5a8bff,#3d5ca8,#1b2138
-            dist/snake-dark.svg?color_snake=#bb9af7&color_dots=#1b2138,#3d5ca8,#5a8bff,#7aa2f7,#82aaff
+      - uses: actions/checkout@v4
+
+      - name: Generate contribution city
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/city.json
+
+      - run: mv profile-3d-contrib dist
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

@@ -46,9 +46,16 @@ Two smaller ones: [r3ckon-style](https://localhostd3veloper.github.io/r3ckon-sty
 </picture>
 </p>
 
-TypeScript and Python, mostly. React, Next.js and Tailwind on the front end, Node, Express and FastAPI behind it, with MongoDB, Postgres and Redis for data. Temporal for workflows, Flutter for mobile, Docker to ship it.
+TypeScript, mostly, with Python when a service needs it. React, Next.js and Tailwind on the front end, Node, Express and FastAPI behind it, with MongoDB, Postgres and Redis for data. Temporal for workflows, Flutter for mobile, Docker to ship it.
 
 ## On GitHub
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/localhostd3veloper/localhostd3veloper/output/city-dark.svg" />
+  <img src="https://raw.githubusercontent.com/localhostd3veloper/localhostd3veloper/output/city.svg" width="100%" alt="A year of contributions drawn as a 3D city, with activity and language charts" />
+</picture>
+</p>
 
 <p>
 <picture>
@@ -61,13 +68,6 @@ TypeScript and Python, mostly. React, Next.js and Tailwind on the front end, Nod
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=localhostd3veloper&amp;hide_border=true&amp;area=true&amp;custom_title=Last%2031%20days&amp;bg_color=0D1117&amp;color=C0CAF5&amp;line=BB9AF7&amp;point=FF9E64&amp;area_color=7AA2F7" />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=localhostd3veloper&amp;hide_border=true&amp;area=true&amp;custom_title=Last%2031%20days&amp;bg_color=FFFFFF&amp;color=24292F&amp;line=BB9AF7&amp;point=FF9E64&amp;area_color=7AA2F7" width="100%" alt="Contributions over the last 31 days" />
-</picture>
-</p>
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/localhostd3veloper/localhostd3veloper/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/localhostd3veloper/localhostd3veloper/output/snake.svg" width="100%" alt="Contribution graph eaten by a snake" />
 </picture>
 </p>
 
