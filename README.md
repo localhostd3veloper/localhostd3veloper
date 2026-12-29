@@ -1,62 +1,84 @@
-<h1 align="center">Gautam Anand</h1>
+# I ship software for a living
 
-<p align="center">
-  Lead Engineer at <a href="https://www.oraczen.ai">Oraczen AI</a><br />
-  <sub>React · TypeScript · Node · FastAPI</sub>
+I'm Gautam Anand, Lead Software Engineer at [Oraczen AI](https://www.oraczen.ai) in Hyderabad. I've been building chatbots since 2020, two years before ChatGPT.
+
+<a href="https://localhostdeveloper.com"><img src="https://img.shields.io/badge/Portfolio-7AA2F7?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+<a href="https://localhostdeveloper.com/resume"><img src="https://img.shields.io/badge/Resume-BB9AF7?style=flat-square&amp;logo=readme&amp;logoColor=white" alt="Resume" /></a>
+<a href="mailto:work.gautam16@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+<a href="https://dev.to/localhostd3veloper"><img src="https://img.shields.io/badge/Dev.to-3B49DF?style=flat-square&amp;logo=devdotto&amp;logoColor=white" alt="Dev.to" /></a>
+<a href="https://www.instagram.com/aree.gautammm"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
+<a href="https://discordapp.com/users/454654067239682049"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Discord" /></a>
+<a href="https://teams.gg/share/rekon"><img src="https://img.shields.io/badge/Valorant-FF4655?style=flat-square&amp;logo=valorant&amp;logoColor=white" alt="Valorant" /></a>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="ridge-dark.svg" />
+  <img src="ridge.svg" width="100%" alt="Line drawing of the Everest ridge" />
+</picture>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/gautam-anand16"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="linkedin" /></a>
-  <a href="mailto:work.gautam16@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="email" /></a>
-  <a href="https://discordapp.com/users/454654067239682049"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="discord" /></a>
-  <a href="https://teams.gg/share/rekon"><img src="https://img.shields.io/badge/Valorant-FF4655?style=flat-square&logo=valorant&logoColor=white" alt="valorant" /></a>
-  <a href="https://localhostdeveloper.com"><img src="https://img.shields.io/badge/Website-0B0D12?style=flat-square&logo=vercel&logoColor=white" alt="website" /></a>
-  <a href="https://dev.to/localhostd3veloper"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" alt="dev.to" /></a>
+## Selected work
+
+**[Kitna Hua](https://kitnahua.in)** ([case study](https://localhostdeveloper.com/work/kitna-hua))<br />
+Split trips and flat bills with friends. Everyone gets one number, and you settle over UPI. Rent posts itself every month, and it works with no signal.<br />
+<sub>Next.js · MongoDB · PWA · UPI</sub>
+
+**[drift-ui](https://drift-ui.dev)** ([case study](https://localhostdeveloper.com/work/drift-ui), [source](https://github.com/localhostd3veloper/drift-ui))<br />
+The components shadcn left out, like a tags input, stepper, tree view and file dropzone. You install them with the shadcn CLI, and the source is yours.<br />
+<sub>React 19 · Tailwind v4 · Radix · Base UI</sub>
+
+**[RPC Devtools](https://rpc-devtools.pages.dev)** ([case study](https://localhostdeveloper.com/work/rpc-devtools), [source](https://github.com/localhostd3veloper/rpc-devtools))<br />
+A Chrome DevTools tab for tRPC, gRPC-web and Connect. Batches split into one row per procedure, and binary protobuf decodes with or without the .proto file.<br />
+<sub>Chrome extension · React 19 · Protobuf · Fumadocs</sub>
+
+**[Finsiq](https://finsiq.vercel.app)** ([case study](https://localhostdeveloper.com/work/finsiq))<br />
+Indian money calculators that print two numbers: what the brochure promises, and what it buys in today's rupees. No login, and your inputs never leave the browser.<br />
+<sub>Next.js · nuqs · Recharts · PWA</sub>
+
+Two smaller ones: [r3ckon-style](https://localhostd3veloper.github.io/r3ckon-style/) is six Claude Code skills that make an agent's output read like I wrote it. [Saanjh](https://saanjh.pages.dev) is a game about walking a flock up a Himalayan ridge, with no score and no timer.
+
+## What I use
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Creact%2Cnextjs%2Ctailwind%2Cnodejs%2Cexpress%2Cfastapi%2Cmongodb%2Cpostgres%2Credis%2Cflutter%2Cdocker&amp;theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts%2Cpy%2Creact%2Cnextjs%2Ctailwind%2Cnodejs%2Cexpress%2Cfastapi%2Cmongodb%2Cpostgres%2Credis%2Cflutter%2Cdocker&amp;theme=light" alt="TypeScript, Python, React, Next.js, Tailwind, Node, Express, FastAPI, MongoDB, Postgres, Redis, Flutter and Docker icons" />
+</picture>
 </p>
 
-## whoami
+TypeScript and Python, mostly. React, Next.js and Tailwind on the front end, Node, Express and FastAPI behind it, with MongoDB, Postgres and Redis for data. Temporal for workflows, Flutter for mobile, Docker to ship it.
 
-Most of my work at Oraczen AI lives in private repos, so this page is the stuff I build on
-my own time.
+## On GitHub
 
-I write TypeScript nearly every day: React on the front end, Node and Express on the
-server, MongoDB for storage. Services that need Python get FastAPI. I also reach for Bun,
-Redux and Tailwind, and I deploy to AWS, Vercel and Firebase with GitHub Actions.
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=localhostd3veloper&amp;hide_border=true&amp;card_width=846&amp;background=0D1117&amp;ring=BB9AF7&amp;fire=FF9E64&amp;currStreakLabel=BB9AF7&amp;currStreakNum=C0CAF5&amp;sideNums=7AA2F7&amp;sideLabels=C0CAF5&amp;dates=787C99&amp;stroke=787C99" />
+  <img src="https://streak-stats.demolab.com?user=localhostd3veloper&amp;hide_border=true&amp;card_width=846&amp;background=FFFFFF&amp;ring=BB9AF7&amp;fire=FF9E64&amp;currStreakLabel=BB9AF7&amp;currStreakNum=24292F&amp;sideNums=7AA2F7&amp;sideLabels=24292F&amp;dates=6E7781&amp;stroke=6E7781" width="100%" alt="GitHub contribution streak" />
+</picture>
+</p>
 
-Away from the keyboard I play Valorant and guitar. I also own a camera I don't use enough.
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=localhostd3veloper&amp;hide_border=true&amp;area=true&amp;custom_title=Last%2031%20days&amp;bg_color=0D1117&amp;color=C0CAF5&amp;line=BB9AF7&amp;point=FF9E64&amp;area_color=7AA2F7" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=localhostd3veloper&amp;hide_border=true&amp;area=true&amp;custom_title=Last%2031%20days&amp;bg_color=FFFFFF&amp;color=24292F&amp;line=BB9AF7&amp;point=FF9E64&amp;area_color=7AA2F7" width="100%" alt="Contributions over the last 31 days" />
+</picture>
+</p>
 
-## building
-
-[**drift-ui**](https://drift-ui.dev) is a component registry for the pieces shadcn/ui
-doesn't ship, like a tags input, stepper, tree view and file dropzone. You install them
-with the shadcn CLI. Built on React 19 and Tailwind v4, with Radix or Base UI underneath.
-([source](https://github.com/localhostd3veloper/drift-ui))
-
-[**breeze**](https://github.com/localhostd3veloper/breeze) is a chat app on Next.js 16 and
-FastAPI that talks to local Ollama models. It streams responses and handles web search,
-image input and extended thinking. ([live](https://breeze.localhostdeveloper.com/chat))
-
-[**faultline.ai**](https://github.com/localhostd3veloper/faultline.ai) reads OpenAPI specs,
-architecture diagrams and Markdown docs, then gives you a production-readiness score and a
-ranked list of what to fix. Rule-based checks run first and an LLM turns their findings into
-the report.
-
-[**code-portfolio**](https://github.com/localhostd3veloper/code-portfolio) is my portfolio
-site, laid out like VS Code. ([live](https://the-vscode-guy.vercel.app))
-
-[**r3ckon-style**](https://github.com/localhostd3veloper/r3ckon-style) is six Claude Code
-skills that make an agent write code and prose the way I do.
-
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/localhostd3veloper/localhostd3veloper/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/localhostd3veloper/localhostd3veloper/output/snake.svg" />
-  <img src="https://raw.githubusercontent.com/localhostd3veloper/localhostd3veloper/output/snake.svg" width="100%" alt="contribution graph eaten by a snake" />
+  <img src="https://raw.githubusercontent.com/localhostd3veloper/localhostd3veloper/output/snake.svg" width="100%" alt="Contribution graph eaten by a snake" />
 </picture>
-
-## now playing
-
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31r3nffy23lhvqffxj6qmbyxpiea&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false" alt="now playing" />
-  </a>
 </p>
+
+## About me
+
+At Oraczen I own the Auron product end to end: web app, API, mobile apps, background workers and a voice bot that joins Google Meet and Teams calls. Before that, at Treacle, I took MongoDB queries from over 10 seconds to 700ms.
+
+I wrote my first line of code in 2016, at 14, in a school computer lab where we had to comment every line. In 2026 I wrote a rule that bans comments.
+
+Outside work I ride, [take photos](https://www.instagram.com/photon.pixels/), sing and play guitar. I peaked at Diamond 2 in Valorant and now just play for fun.
+
+## Now playing
+
+<a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31r3nffy23lhvqffxj6qmbyxpiea&amp;cover_image=true&amp;theme=spotify-embed&amp;show_offline=false&amp;background_color=121212&amp;interchange=false" alt="Now playing on Spotify" /></a>
